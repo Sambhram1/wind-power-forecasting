@@ -1,0 +1,15 @@
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+lightgbm
+xgboost
+PyWavelets
+vmdpy
+torch
+chronos-forecasting
+matplotlib
+pytest
+python-pptx
+streamlit

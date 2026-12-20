@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.playwright-mcp/
+# Review decks hold team names and USNs; keep them out of the public repository.
+*.pptx
+SPEAKER_NOTES.md

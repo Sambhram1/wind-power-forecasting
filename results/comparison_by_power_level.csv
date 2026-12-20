@@ -1,0 +1,9 @@
+hours_ahead,real_power,share_of_time_%,bias_kW,typical_error_kW
+1.0,Calm (0-200 kW),39.5,68.0,81.6
+1.0,Moderate (200-1000 kW),38.1,40.0,181.1
+1.0,Strong (1000-1900 kW),14.6,-173.6,295.6
+1.0,Full power (1900+ kW),7.7,-214.8,216.5
+6.0,Calm (0-200 kW),39.5,218.6,220.7
+6.0,Moderate (200-1000 kW),38.1,85.4,249.2
+6.0,Strong (1000-1900 kW),14.7,-421.8,475.3
+6.0,Full power (1900+ kW),7.7,-660.1,660.1
